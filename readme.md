@@ -1,6 +1,6 @@
 # 💻 Repositorio de Programación III
 
-👤 **Autor:** Christian Castañeda
+👤 **Autor:** Christian Marco Castañeda Cazco
 
 Bienvenido al repositorio oficial de la materia **Programación III**. En este espacio se almacenarán todos los proyectos, prácticas y ejercicios desarrollados durante el curso, abarcando desde la estructuración de interfaces web hasta el desarrollo de aplicaciones completas del lado del servidor y del cliente (Fullstack).
 
