@@ -1,4 +1,4 @@
-git # 💻 Repositorio de Programación III
+# 💻 Repositorio de Programación III
 
 👤 **Autor:** Christian Castañeda
 
