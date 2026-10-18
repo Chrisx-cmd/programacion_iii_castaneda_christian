@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de prueba de manejo en Imperium Motors</title>
+</head>
+
+<body>
+    <header>
+        <h1>Imperium Motors</h1>
+        <p>Solicita una prueba de manejo</p>
+    </header>
+
+
+    <hr>
+    <main>
+        <form action="#" method="get" id="solicitud-prueba">
+            <fieldset>
+                <legend>Información de la solicitud</legend>
+                <label for="codigo_solicitud">
+                    Código de solicitud:
+                </label>
+                <input type="text" id="codigo_solicitud" name="codigo_solicitud" placeholder="IM-001" maxlength="10" required>
+                <br><br>
+                <label for="asesor">
+                    Asesor de ventas:
+                </label>
+                <select id="asesor" name="asesor" required>
+                    <option value="">
+                        Selecciona un asesor
+                    </option>
+                    <option value="asesor-centro">
+                        Asesor de sucursal Centro
+                    </option>
+                    <option value="asesora-norte">
+                        Asesora de sucursal Norte
+                    </option>
+                    <option value="asesor-sur">
+                        Asesor de sucursal Sur
+                    </option>
+                </select>
+
+                <br><br>
+
+                <label for="modelo">
+                    Modelo que deseas probar:
+                </label>
+                <input type="text" id="modelo" name="modelo" placeholder="Ej. Honda" required>
+                <br><br>
+                <label for="fecha_prueba">
+                    Fecha preferida para la prueba:
+                </label>
+                <input type="date" id="fecha_prueba" name="fecha_prueba" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Preferencias de la prueba</legend>
+                <p>Tipo de recorrido:</p>
+                <input type="radio" id="recorrido-ciudad" name="recorrido" value="ciudad" required>
+                <label for="recorrido-ciudad">Ciudad</label>
+                <input type="radio" id="recorrido-carretera" name="recorrido" value="carretera">
+                <label for="recorrido-carretera">Carretera</label>
+                <input type="radio" id="recorrido-mixto" name="recorrido" value="mixto">
+                <label for="recorrido-mixto">Mixto</label>
+
+                <br><br>
+
+                <label for="experiencia">
+                    Años de experiencia conduciendo:
+                </label>
+                <input type="number" id="experiencia" name="experiencia" min="0" max="80" value="1">
+                <p>Servicios de interés:</p>
+                <input type="checkbox" id="equipo-proteccion" name="servicios" value="equipo-proteccion">
+                <label for="equipo-proteccion">
+                    Equipo de protección
+                </label>
+
+                <br>
+
+                <input type="checkbox" id="financiamiento" name="servicios" value="financiamiento">
+                <label for="financiamiento">
+                    Información de financiamiento
+                </label>
+
+                <br>
+
+                <input type="checkbox" id="accesorios" name="servicios" value="accesorios">
+                <label for="accesorios">
+                    Información de accesorios
+                </label>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Comentarios</legend>
+                <label for="comentarios">
+                    Comenta tu opinion:
+                </label>
+
+                <br>
+
+                <textarea id="comentarios" name="comentarios" rows="5" cols="45" maxlength="500"
+                    placeholder="alguna consulta..." required></textarea>
+            </fieldset>
+
+            <br>
+
+            <button type="submit">
+                Solicitar prueba de manejo
+            </button>
+            <button type="reset">
+                Limpiar
+            </button>
+        </form>
+    </main>
+    <hr>
+    <footer>
+        <p>
+            <small>
+                Imperium Motors - 2026
+            </small>
+        </p>
+    </footer>
+</body>
+</html>
