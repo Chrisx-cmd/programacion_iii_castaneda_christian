@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción y Cotización - Imperium Motors</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header id="cabecera" title="Inscripción y Cotización - Imperium Motors">
+        <h1>Imperium Motors</h1>
+        <h2>Registro y Solicitud de Prueba de Manejo</h2>
+    </header>
+
+    <nav id="menu" title="Menú Principal de Imperium Motors">
+        <a href="index.html">Inicio</a><br>
+        <a href="modelos.html">Modelos que tenemos</a><br>
+        <a href="servicios.html">Servicios que ofrecemos</a><br>
+        <a href="multimedia.html">Videos, sonidos y fotos</a><br>
+        <a href="inscripcion.html">Registra o cotiza tu moto</a><br>
+    </nav>
+
+    <main id="contenido" title="Formulario de Inscripción">
+        <h2>Solicitud de Cotización y Test Drive</h2>
+        <p>
+            Completa tus datos en el formulario para agendar una prueba de manejo o solicitar información de financiamiento.
+        </p>
+
+        <form action="#" method="get" id="registro-moto">
+            <fieldset>
+                <legend>Datos personales</legend>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Christian" minlength="3" maxlength="40" required>
+                <br><br>
+
+                <label for="apellido">Apellido:</label><br>
+                <input type="text" id="apellido" name="apellido" placeholder="Ej. Castañeda" minlength="3" maxlength="40" required>
+                <br><br>
+
+                <label for="cedula">Cédula:</label><br>
+                <input type="text" id="cedula" name="cedula" placeholder="Ej. 1723456789" minlength="10" maxlength="10" required>
+                <br><br>
+
+                <label for="correo">Correo electrónico:</label><br>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Preferencia de la motocicleta</legend>
+                <label for="modelo">Modelo de interés:</label><br>
+                <select id="modelo" name="modelo" required>
+                    <option value="">Selecciona un modelo</option>
+                    <option value="honda-cb125f">Honda CB125F</option>
+                    <option value="honda-cbr250r">Honda CBR 250R</option>
+                    <option value="yamaha-fzs">Yamaha FZ-S FI</option>
+                    <option value="yamaha-xtz150">Yamaha XTZ150</option>
+                    <option value="suzuki-gsx150">Suzuki GSX-R150</option>
+                    <option value="suzuki-vstrom250">Suzuki V-Strom 250</option>
+                </select>
+                <br><br>
+
+                <label for="presupuesto">Presupuesto aproximado ($):</label><br>
+                <input type="number" id="presupuesto" name="presupuesto" min="500" max="50000" step="500" value="3000">
+                <br><br>
+
+                <label for="fecha">Fecha preferida para la prueba:</label><br>
+                <input type="date" id="fecha" name="fecha" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Opciones de compra y equipamiento</legend>
+                <p>Tipo de transmisión:</p>
+                <input type="radio" id="manual" name="transmision" value="manual" checked>
+                <label for="manual">Manual</label>
+                <input type="radio" id="automatica" name="transmision" value="automatica">
+                <label for="automatica">Automática</label>
+                <br><br>
+
+                <p>Servicios de interés:</p>
+                <input type="checkbox" id="casco" name="servicios" value="casco">
+                <label for="casco">Casco de protección</label>
+                <br>
+                <input type="checkbox" id="financiamiento" name="servicios" value="financiamiento">
+                <label for="financiamiento">Información de financiamiento</label>
+                <br>
+                <input type="checkbox" id="accesorios" name="servicios" value="accesorios">
+                <label for="accesorios">Accesorios y maleteros</label>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Comentarios</legend>
+                <label for="comentarios">Comentarios o preguntas:</label><br>
+                <textarea id="comentarios" name="comentarios" rows="5" cols="45" maxlength="500" placeholder="Escribe tu consulta aquí..."></textarea>
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Solicitar registro</button>
+            <button type="reset">Limpiar datos</button>
+        </form>
+
+        <footer id="contacto">
+            <p>
+                <small>Imperium Motors</small>
+            </p>
+            <p>Contacto: <a href="mailto:christianm.castaneda@ute.edu.ec">christianm.castaneda@ute.edu.ec</a></p>
+            <p>Autor: Christian Castañeda</p>
+        </footer>
+    </main>
+</body>
+
+</html>
