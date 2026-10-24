@@ -1,0 +1,67 @@
+body { 
+    margin: 0; 
+    background-color: #f4f1ea; 
+    color: #1f2933; 
+    font-family: Arial, Helvetica, sans-serif; 
+}
+.portada { 
+    width: 100%; 
+    padding: 48px 24px; 
+    background-color: #1f2933; 
+    color: #f4f1ea; 
+}
+.portada h1 { 
+    margin-top: 0; 
+    color: #67d5df; 
+    font-size: 40px; 
+}
+.portada p { 
+    max-width: 640px; 
+    color: #f4f1ea; 
+    font-size: 20px; 
+}
+.bienvenida { 
+    min-height: 70vh; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 32px 24px; 
+    text-align: center; 
+}
+.bienvenida h2 { 
+    margin-bottom: 8px; 
+    font-size: 32px; 
+}
+.bienvenida p { 
+    max-width: 620px; 
+    font-size: 18px; 
+    line-height: 1.6; 
+}
+.bienvenida a { 
+    display: inline-block; 
+    margin-top: 10px; 
+    padding: 12px 18px; 
+    border-radius: 4px; 
+    background-color: #e4572e; color: #ffffff; 
+    font-weight: bold; 
+    text-decoration: none; 
+}
+.titulo-historia { 
+    max-width: 900px; 
+    margin: 30px auto 0; 
+    padding: 0 24px; 
+}
+.historia { 
+    width: min(80%, 850px); 
+    min-height: 180px; 
+    display: flex; 
+    align-items: center; 
+    margin: 0 auto 40px; 
+    padding: 30px; 
+    font-size: 16px; 
+}
+.historia p { 
+    font-size: 16px; 
+    line-height: 1.6; 
+}

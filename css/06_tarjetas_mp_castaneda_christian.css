@@ -1,0 +1,63 @@
+
+body {
+    margin: 0;
+    background-color: #f4f1ea;
+    color: #1f2933;
+    font-family: Arial, sans-serif;
+}
+header {
+    padding: 28px 20px;
+    background-color: #1f2933;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    color: #f4f1ea;
+}
+header p {
+    margin-bottom: 0;
+    color: #67d5df;
+}
+main {
+    padding: 24px;
+}
+section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+h2 {
+    color: #1f2933;
+    text-align: center;
+}
+.tarjeta {
+    width: 100%;
+    max-width: 350px;
+    min-height: 170px;
+    margin: 20px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 3px solid #e4572e;
+    border-radius: 8px;
+}
+.tarjeta h3 {
+    margin-top: 0;
+    color: #1f2933;
+}
+.tarjeta p {
+    color: #45525e;
+}
+.urbana {
+    border-color: #087e8b;
+}
+.deportiva {
+    border-color: #e4572e;
+}
+.aventura {
+    border-color: #647a55;
+}
+footer {
+    padding: 16px;
+    background-color: #1f2933;
+    color: #f4f1ea;
+    text-align: center;
+}

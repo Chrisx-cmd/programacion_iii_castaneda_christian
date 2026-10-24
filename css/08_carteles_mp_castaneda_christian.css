@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body { 
+    margin: 0; 
+    background-color: #f4f1ea; 
+    color: #1f2933; 
+    font-family: Arial, sans-serif; 
+}
+header { 
+    padding: 30px; 
+    background-color: #1f2933; 
+    text-align: center; 
+}
+header h1 { 
+    color: #f4f1ea; 
+    font-size: 32px; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+}
+header p { color: #67d5df; }
+nav { 
+    padding: 16px; 
+    background-color: #087e8b; 
+}
+nav a { color: #ffffff; font-weight: bold; text-decoration: none; }
+main {
+    max-width: 900px; 
+    margin: 30px auto; 
+    padding: 20px; 
+}
+.cartel { padding: 28px; margin-bottom: 24px; border: 3px solid; border-radius: 8px; text-align: center; }
+.cartel h2 { font-family: Georgia, serif; font-size: 28px; font-weight: 800; text-transform: uppercase; }
+.cartel h3 { font-size: 22px; font-weight: 600; }
+.descripcion { font-size: 18px; line-height: 1.7; }
+.frase { font-size: 21px; font-weight: bold; font-style: italic; text-decoration: underline; }
+.firma { font-size: 13px; text-transform: uppercase; }
+.urbana { background-color: #ffffff; border-color: #087e8b; }
+.urbana h3 { color: #087e8b; }
+.deportiva { background-color: #fffaf5; border-color: #e4572e; }
+.deportiva h3 { color: #c84724; }
+.aventura { background-color: #f0f2ea; border-color: #647a55; }
+.aventura h3 { color: #526842; }
+footer { padding: 20px; background-color: #1f2933; color: #f4f1ea; text-align: center; }
