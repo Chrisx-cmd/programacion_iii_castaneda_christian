@@ -1,0 +1,16 @@
+.modelo { 
+    display: none;
+    margin: 6px; 
+    background-color: #1f2933; 
+    color: #ffffff; 
+    border-left: 4px solid #e4572e; 
+}
+.honda {
+    background-color: #e4572e;
+}
+.yamaha{
+    background-color: aqua;
+}
+.rola {
+    background-color: bisque;
+}

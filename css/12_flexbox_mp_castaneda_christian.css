@@ -1,0 +1,15 @@
+body { padding: 20px; background-color: #f4f1ea; color: #1f2933; font-family: Arial, Helvetica, sans-serif; }
+.contenedor1, .contenedor2, .contenedor3, .contenedor4 { display: flex; gap: 10px; margin-bottom: 14px; padding: 14px; background-color: #dce9e8; }
+.contenedor1 { flex-direction: column-reverse; }
+.contenedor2 { flex-direction: row; }
+.contenedor3 { flex-direction: row-reverse; }
+.contenedor4 { flex-direction: column; }
+.personaje { min-width: 120px; padding: 16px; border: 2px solid #e4572e; background-color: #1f2933; color: #ffffff; }
+.escuadrones1, .escuadrones2, .escuadrones3, .escuadrones4, .escuadrones5, .escuadrones6 { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; padding: 14px; background-color: #dce9e8; }
+.escuadrones1 { justify-content: space-between; }
+.escuadrones2 { justify-content: flex-end; }
+.escuadrones3 { justify-content: flex-start; }
+.escuadrones4 { justify-content: center; }
+.escuadrones5 { justify-content: space-around; }
+.escuadrones6 { justify-content: space-evenly; }
+.escuadron { padding: 16px; border: 2px solid #087e8b; background-color: #1f2933; color: #ffffff; }

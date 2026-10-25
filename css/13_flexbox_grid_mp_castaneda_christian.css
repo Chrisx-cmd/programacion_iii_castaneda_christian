@@ -1,0 +1,16 @@
+body { margin: 0; padding: 20px; background-color: #f4f1ea; color: #1f2933; font-family: Arial, Helvetica, sans-serif; }
+.contenedor { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 20px; background-color: #dce9e8; }
+.personaje { min-width: 0; padding: 18px; background-color: #1f2933; border: 2px solid #e4572e; color: #ffffff; text-align: center; }
+.consejo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 20px; background-color: #dce9e8; }
+.operaciones { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 12px; padding: 20px; background-color: #1f2933; }
+.operacion { padding: 24px 12px; background-color: #087e8b; border: 2px solid #67d5df; color: #ffffff; text-align: center; }
+.hangar { display: grid; grid-template-columns: 1fr; grid-template-rows: 70px 130px 90px; gap: 10px; padding: 20px; background-color: #1f2933; }
+.hangar div { display: grid; place-items: center; padding: 16px; background-color: #087e8b; border: 2px solid #67d5df; color: #ffffff; text-align: center; }
+.flota { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 30px; padding: 20px; background-color: #dce9e8; }
+.flota div { padding: 24px; background-color: #087e8b; border: 2px solid #1f2933; color: #ffffff; text-align: center; }
+.consejo2 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; padding: 20px; background-color: #dce9e8; }
+.naves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 12px; padding: 20px; background-color: #1f2933; }
+.naves div, .misiones div { padding: 22px 14px; background-color: #087e8b; border: 2px solid #67d5df; color: #ffffff; text-align: center; }
+.misiones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 20px; background-color: #1f2933; }
+.misiones .destacada { grid-column: span 2; background-color: #e4572e; border-color: #f4f1ea; }
+.misiones .mision-principal { grid-row: span 2; display: grid; place-items: center; background-color: #526842; border-color: #f4f1ea; }

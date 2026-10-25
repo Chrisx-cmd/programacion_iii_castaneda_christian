@@ -1,0 +1,41 @@
+.pagina { 
+    display: grid; 
+    grid-template-columns: minmax(0, 3fr) minmax(190px, 1fr); 
+    grid-template-areas: "header header" 
+    "nav nav" 
+    "main aside" 
+    "footer footer"; 
+    gap: 15px; 
+}
+header { 
+    grid-area: header; 
+    background-color: #1f2933; 
+    color: #f4f1ea; 
+}
+nav { 
+    grid-area: nav; 
+    gap: 20px; 
+    padding: 16px; 
+    background-color: #087e8b; 
+}
+nav a { 
+    color: #ffffff; 
+    font-weight: bold; 
+}
+main { 
+    grid-area: main; 
+    min-height: 240px; 
+    padding: 22px; 
+    background-color: #ffffff; 
+}
+aside { 
+    grid-area: aside; 
+    padding: 22px; 
+    background-color: #dce9e8; 
+}
+footer { 
+    grid-area: footer; 
+    padding: 16px; 
+    background-color: #1f2933; 
+    color: #f4f1ea; 
+}
