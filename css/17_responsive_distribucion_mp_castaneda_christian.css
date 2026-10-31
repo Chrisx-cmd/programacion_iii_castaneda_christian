@@ -1,0 +1,169 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f1ea;
+    color: #1f2933;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.encabezado {
+    padding: 2rem 1rem;
+    background-color: #1f2933;
+    text-align: center;
+}
+
+.encabezado h1 {
+    color: #67d5df;
+    font-size: 2rem;
+}
+
+.encabezado p {
+    color: #f4f1ea;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background-color: #087e8b;
+}
+
+.menu a {
+    color: #ffffff;
+    font-weight: bold;
+    text-underline-offset: 4px;
+}
+
+.distribucion {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    width: 92%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.principal {
+    min-width: 0;
+    padding: 1.25rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #1f2933;
+}
+
+.misiones {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+}
+
+.mision {
+    padding: 1.25rem;
+    background-color: #f4f1ea;
+    border: 1px solid #c7ced3;
+    border-radius: 6px;
+}
+
+.mision h3,
+.piloto h3 {
+    color: #087e8b;
+}
+
+#servicios {
+    margin-top: 2rem;
+}
+
+.escuadron {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+}
+
+.piloto {
+    padding: 1.25rem;
+    background-color: #e3eeec;
+    border: 2px solid #087e8b;
+    border-radius: 6px;
+}
+
+.lateral {
+    min-width: 0;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border-left: 4px solid #e4572e;
+    border-radius: 6px;
+}
+
+.lateral ul {
+    padding-left: 1.5rem;
+}
+
+.estado {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: #526842;
+    color: #ffffff;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+footer {
+    padding: 1.5rem;
+    background-color: #1f2933;
+    color: #f4f1ea;
+    text-align: center;
+}
+
+footer a {
+    color: #67d5df;
+}
+
+@media (min-width: 600px) {
+    .encabezado h1 {
+        font-size: 2.5rem;
+    }
+
+    .menu {
+        flex-direction: row;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .misiones,
+    .escuadron {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1000px) {
+    .encabezado h1 {
+        font-size: 3rem;
+    }
+
+    .distribucion {
+        grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+    }
+
+    .principal {
+        padding: 2rem;
+    }
+
+    .misiones {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .escuadron {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
