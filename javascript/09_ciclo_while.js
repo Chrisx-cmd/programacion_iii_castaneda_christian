@@ -55,3 +55,25 @@ do {
     console.log("Semana " + semanas + ": Ahorro actual: " + ahorro + "$");
 } while (ahorro < meta);
 console.log("Rick ha comprado la pistola de portales despues de " + semanas + " semanas.");
+
+
+let cristales = [5,10,15,20,25,60,30,15,40,45,50];
+let objetivo = 150;
+let energiaTotal = 0;
+let indice = 0;
+while (indice < cristales.length) {
+    let cristal = cristales[indice];
+    energiaTotal += cristal
+    indice++;
+    if (cristal<20){
+        console.log("Cristal: " + cristal);
+        continue;
+    }
+    energiaTotal += cristal;
+    console.log("Cristal: " + cristal + " agregado. Energia total: " + energiaTotal);
+    if (energiaTotal >=objetivo){
+        console.log("Objetivo de energia alcanzado con cristales");
+        break;
+    }
+}
+console.log("Energia total acumulada: " + energiaTotal)
