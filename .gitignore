@@ -1,59 +1,43 @@
-==========================================
-
-Dependencies
-
-==========================================
-
+# ==========================================
+# Dependencies
+# ==========================================
 node_modules/
 .pnp
 .pnp.js
 
-==========================================
-
-Testing
-
-==========================================
-
+# ==========================================
+# Testing
+# ==========================================
 coverage/
 .nyc_output/
 
-==========================================
+# ==========================================
+# Production / Build / Compiled Output
+# ==========================================
 
-Production / Build / Compiled Output
-
-==========================================
-
-NestJS / TypeScript
-
+# NestJS / TypeScript
 dist/
 out/
 *.tsbuildinfo
 
-ReactJS (Vite, Create React App, Next.js)
-
+# ReactJS (Vite, Create React App, Next.js)
 build/
 .next/
 
-==========================================
-
-Logs
-
-==========================================
-
+# ==========================================
+# Logs
+# ==========================================
 logs/
-.log
-npm-debug.log
+*.log
+npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 .pnpm-debug.log*
 
-==========================================
-
-Environment Variables & Secrets
-
-==========================================
-
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
 .env
 .env.local
 .env.development.local
@@ -61,12 +45,9 @@ Environment Variables & Secrets
 .env.production.local
 *.pem
 
-==========================================
-
-Caches / Framework Temp Files
-
-==========================================
-
+# ==========================================
+# Caches / Framework Temp Files
+# ==========================================
 .npm
 .eslintcache
 .stylelintcache
@@ -78,30 +59,25 @@ Caches / Framework Temp Files
 .vercel/
 .turbo/
 
-==========================================
+# ==========================================
+# OS / Editor Files
+# ==========================================
 
-OS / Editor Files
-
-==========================================
-
-macOS
-
+# macOS
 .DS_Store
 .AppleDouble
 .LSOverride
 
-Windows
-
+# Windows
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 
-IDEs (VS Code, WebStorm, etc.)
-
+# IDEs (VS Code, WebStorm, etc.)
 .vscode/
 .idea/
 *.suo
-.ntvs
+*.ntvs*
 *.njsproj
 *.sln
 *.sw?
