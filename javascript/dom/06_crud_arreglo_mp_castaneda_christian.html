@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de motocicletas | Imperium Motors</title>
+    <script src="06_crud_arreglo_mp_castaneda_christian.js" defer></script>
+</head>
+<body>
+    <h1>Registro de motocicletas</h1>
+    <h2 id="tituloFormulario">Registro de modelo</h2>
+    <form id="formulario">
+        <label for="nombre">Modelo:</label>
+        <input type="text" id="nombre" required>
+
+        <label for="categoria">Categoría:</label>
+        <select id="categoria">
+            <option value="urbana">Urbana</option>
+            <option value="deportiva">Deportiva</option>
+            <option value="doble_proposito">Doble propósito</option>
+        </select>
+
+        <label for="estado">Estado:</label>
+        <select id="estado">
+            <option value="disponible">Disponible</option>
+            <option value="reservada">Reservada</option>
+            <option value="mantenimiento">En mantenimiento</option>
+        </select>
+
+        <button type="submit" id="guardar">Agregar</button>
+        <button type="button" id="cancelar" hidden>Cancelar</button>
+    </form>
+
+    <h2>Motocicletas registradas</h2>
+    <h2 id="cantidad">Cantidad: 0</h2>
+    <div id="contenedor"></div>
+</body>
+</html>
