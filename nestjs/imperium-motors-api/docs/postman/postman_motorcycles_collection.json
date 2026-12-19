@@ -1,0 +1,361 @@
+{
+  "info": {
+    "_postman_id": "e5f6a7b8-c9d0-4e1f-9a2b-3c4d5e6f7081",
+    "name": "Imperium Motors - Motorcycles Collection",
+    "description": "Colección de peticiones para probar el módulo de motocicletas (motorcycles). Utiliza la variable {{baseUrl}} = http://localhost:3000/api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000/api",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "motorcycles",
+      "item": [
+        {
+          "name": "1. Crear motocicleta (placa se normaliza a mayúsculas)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"model\": \"Honda CB125F\",\n  \"brand\": \"Honda\",\n  \"plate\": \"im-125-a\",\n  \"displacement\": 125,\n  \"price\": 2200,\n  \"status\": \"available\",\n  \"categoryId\": \"PEGA-AQUI-EL-ID-DE-CATEGORIA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2. Crear segunda motocicleta (estado reserved)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"model\": \"Yamaha MT-03\",\n  \"brand\": \"Yamaha\",\n  \"plate\": \"IM-300-B\",\n  \"displacement\": 321,\n  \"price\": 5499.99,\n  \"status\": \"reserved\",\n  \"categoryId\": \"PEGA-AQUI-EL-ID-DE-CATEGORIA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3. Categoría inexistente — 404",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"model\": \"Suzuki GN125\",\n  \"brand\": \"Suzuki\",\n  \"plate\": \"IM-999-Z\",\n  \"displacement\": 125,\n  \"price\": 1900,\n  \"categoryId\": \"00000000-0000-4000-8000-000000000000\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4. categoryId que no es UUID — 400",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"model\": \"Suzuki GN125\",\n  \"brand\": \"Suzuki\",\n  \"plate\": \"IM-999-Y\",\n  \"displacement\": 125,\n  \"price\": 1900,\n  \"categoryId\": \"abc\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "5. Estado inválido — 400",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"model\": \"Suzuki GN125\",\n  \"brand\": \"Suzuki\",\n  \"plate\": \"IM-999-X\",\n  \"displacement\": 125,\n  \"price\": 1900,\n  \"status\": \"sold\",\n  \"categoryId\": \"PEGA-AQUI-EL-ID-DE-CATEGORIA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "6. Campo no permitido — 400 por forbidNonWhitelisted",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"model\": \"Suzuki GN125\",\n  \"brand\": \"Suzuki\",\n  \"plate\": \"IM-999-W\",\n  \"displacement\": 125,\n  \"price\": 1900,\n  \"color\": \"rojo\",\n  \"categoryId\": \"PEGA-AQUI-EL-ID-DE-CATEGORIA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "7. Listar motocicletas (con categoría anidada)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "8. Obtener motocicleta por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles/PEGA-AQUI-EL-ID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles",
+                "PEGA-AQUI-EL-ID"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "9. Motocicleta inexistente — 404",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles/00000000-0000-4000-8000-000000000000",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles",
+                "00000000-0000-4000-8000-000000000000"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "10. Actualizar precio y estado",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"price\": 2350,\n  \"status\": \"maintenance\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles/PEGA-AQUI-EL-ID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles",
+                "PEGA-AQUI-EL-ID"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "11. Cambiar de categoría",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"categoryId\": \"OTRO-ID-DE-CATEGORIA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles/PEGA-AQUI-EL-ID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles",
+                "PEGA-AQUI-EL-ID"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "12. Intentar borrar la categoría con motocicletas — 409",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/categories/PEGA-AQUI-EL-ID-DE-CATEGORIA",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "categories",
+                "PEGA-AQUI-EL-ID-DE-CATEGORIA"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "13. Borrar motocicleta — 204",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/motorcycles/PEGA-AQUI-EL-ID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "motorcycles",
+                "PEGA-AQUI-EL-ID"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
